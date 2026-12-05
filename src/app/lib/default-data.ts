@@ -1507,7 +1507,54 @@ const questRewards: v5QuestReward[] = [
         slug: "gp10",
         display: "Recieve 10,000 GP"
     },
-
+    {
+        slug: "dkmatter15",
+        display: "Recieve 15 Dark Matter"
+    },
+    {
+        slug: "dkmatter12",
+        display: "Recieve 12 Dark Matter"
+    },
+    {
+        slug: "dkmatter10",
+        display: "Recieve 10 Dark Matter"
+    },
+    {
+        slug: "dkmatter9",
+        display: "Recieve 9 Dark Matter"
+    },
+    {
+        slug: "dkmatter8",
+        display: "Recieve 8 Dark Matter"
+    },
+    {
+        slug: "dkmatter7",
+        display: "Recieve 7 Dark Matter"
+    },
+    {
+        slug: "dkmatter6",
+        display: "Recieve 6 Dark Matter"
+    },
+    {
+        slug: "dkmatter5",
+        display: "Recieve 5 Dark Matter"
+    },
+    {
+        slug: "dkmatter4",
+        display: "Recieve 4 Dark Matter"
+    },
+    {
+        slug: "dkmatter3",
+        display: "Recieve 3 Dark Matter"
+    },
+    {
+        slug: "dkmatter2",
+        display: "Recieve 2 Dark Matter"
+    },
+    {
+        slug: "dkmatter1",
+        display: "Recieve 1 Dark Matter"
+    },
 ];
 
 
