@@ -1419,7 +1419,75 @@ const questRewards: v5QuestReward[] = [
         slug: "item_t8",
         display: "Recieve a Tier 8 item"
     },
-    
+    {
+        slug: "legend",
+        display: "Recieve the Legend Sword"
+    },
+    {
+        slug: "pass",
+        display: "Recieve the Pass"
+    },
+    {
+        slug: "package",
+        display: "Recieve the Package"
+    },
+    {
+        slug: "sandruby",
+        display: "Recieve the Sand Ruby"
+    },
+    {
+        slug: "baronkey",
+        display: "Recieve the Baron Key"
+    },
+    {
+        slug: "twinharp",
+        display: "Recieve the Twin Harp"
+    },
+    {
+        slug: "earthcrystal",
+        display: "Recieve the Earth Crystal"
+    },
+    {
+        slug: "magmakey",
+        display: "Recieve the Magma Key"
+    },
+    {
+        slug: "towerkey",
+        display: "Recieve the Tower Key"
+    },
+    {
+        slug: "hook",
+        display: "Recieve the Hook"
+    },
+    {
+        slug: "lucakey",
+        display: "Recieve the Luca Key"
+    },
+    {
+        slug: "darkness",
+        display: "Recieve the Darkness Crystal"
+    },
+    {
+        slug: "pan",
+        display: "Recieve the Pan"
+    },
+    {
+        slug: "rattail",
+        display: "Recieve the Rat Tail"
+    },
+    {
+        slug: "pinktail",
+        display: "Recieve the Pink Tail"
+    },
+    {
+        slug: "adamant",
+        display: "Recieve the Adamant"
+    },
+    {
+        slug: "keyitem",
+        display: "Recieve a key item"
+    },
+
 
 ];
 
