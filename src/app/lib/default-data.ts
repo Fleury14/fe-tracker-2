@@ -1140,6 +1140,10 @@ const questRewards: v5QuestReward[] = [
         display: "Recruit FuSoYa"
     },
     {
+        slug: "excluded_char",
+        display: "Recruit a random excluded character"
+    },
+    {
         slug: "char",
         display: "Recruit a random character"
     },
