@@ -1487,7 +1487,26 @@ const questRewards: v5QuestReward[] = [
         slug: "keyitem",
         display: "Recieve a key item"
     },
-
+    {
+        slug: "gp250",
+        display: "Recieve 250,000 GP"
+    },
+    {
+        slug: "gp100",
+        display: "Recieve 100,000 GP"
+    },
+    {
+        slug: "gp50",
+        display: "Recieve 50,000 GP"
+    },
+    {
+        slug: "gp25",
+        display: "Recieve 25,000 GP"
+    },
+    {
+        slug: "gp10",
+        display: "Recieve 10,000 GP"
+    },
 
 ];
 
