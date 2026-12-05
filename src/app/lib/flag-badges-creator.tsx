@@ -251,6 +251,10 @@ const renderTreasure = (flags: string) => {
             TreasureText.push(<span key="unrestrict-under" className="flag-badge"> Overworld unaffected by maxtier</span>);
          }
     }
+    if (trString.indexOf('dkmatter') >= 0) {
+        const dkAmount = trString.slice(trString.indexOf('dkmatter') + 9, trString.indexOf('dkmatter') + 11);
+        TreasureText.push(<span key="tdarkmatter" className="flag-badge"> {dkAmount} DarkMatter in chests</span>);
+    }
 
     return (<div className="flex flex-wrap items-center">{TreasureText}</div>)
 }
@@ -485,6 +489,9 @@ const renderKeyItems = (flags: string) => {
     }
     if (keyItemString.indexOf('moon') >= 0) {
         keyItems.push(<span key="moon" className="flag-badge">Moon</span>);
+    }
+    if (keyItemString.indexOf('shop') >= 0) {
+        keyItems.push(<span key="shop" className="flag-badge">Shops</span>);
     }
     if (keyItemString.indexOf('char') >= 0) {
         keyItems.push(<span key="char" className="flag-badge">Character checks</span>);

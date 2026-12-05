@@ -1140,6 +1140,10 @@ const questRewards: v5QuestReward[] = [
         display: "Recruit FuSoYa"
     },
     {
+        slug: "excluded_char",
+        display: "Recruit a random excluded character"
+    },
+    {
         slug: "char",
         display: "Recruit a random character"
     },
@@ -1419,8 +1423,142 @@ const questRewards: v5QuestReward[] = [
         slug: "item_t8",
         display: "Recieve a Tier 8 item"
     },
-    
-
+    {
+        slug: "legend",
+        display: "Recieve the Legend Sword"
+    },
+    {
+        slug: "pass",
+        display: "Recieve the Pass"
+    },
+    {
+        slug: "package",
+        display: "Recieve the Package"
+    },
+    {
+        slug: "sandruby",
+        display: "Recieve the Sand Ruby"
+    },
+    {
+        slug: "baronkey",
+        display: "Recieve the Baron Key"
+    },
+    {
+        slug: "twinharp",
+        display: "Recieve the Twin Harp"
+    },
+    {
+        slug: "earthcrystal",
+        display: "Recieve the Earth Crystal"
+    },
+    {
+        slug: "magmakey",
+        display: "Recieve the Magma Key"
+    },
+    {
+        slug: "towerkey",
+        display: "Recieve the Tower Key"
+    },
+    {
+        slug: "hook",
+        display: "Recieve the Hook"
+    },
+    {
+        slug: "lucakey",
+        display: "Recieve the Luca Key"
+    },
+    {
+        slug: "darkness",
+        display: "Recieve the Darkness Crystal"
+    },
+    {
+        slug: "pan",
+        display: "Recieve the Pan"
+    },
+    {
+        slug: "rattail",
+        display: "Recieve the Rat Tail"
+    },
+    {
+        slug: "pinktail",
+        display: "Recieve the Pink Tail"
+    },
+    {
+        slug: "adamant",
+        display: "Recieve the Adamant"
+    },
+    {
+        slug: "keyitem",
+        display: "Recieve a key item"
+    },
+    {
+        slug: "gp250",
+        display: "Recieve 250,000 GP"
+    },
+    {
+        slug: "gp100",
+        display: "Recieve 100,000 GP"
+    },
+    {
+        slug: "gp50",
+        display: "Recieve 50,000 GP"
+    },
+    {
+        slug: "gp25",
+        display: "Recieve 25,000 GP"
+    },
+    {
+        slug: "gp10",
+        display: "Recieve 10,000 GP"
+    },
+    {
+        slug: "dkmatter15",
+        display: "Recieve 15 Dark Matter"
+    },
+    {
+        slug: "dkmatter12",
+        display: "Recieve 12 Dark Matter"
+    },
+    {
+        slug: "dkmatter10",
+        display: "Recieve 10 Dark Matter"
+    },
+    {
+        slug: "dkmatter9",
+        display: "Recieve 9 Dark Matter"
+    },
+    {
+        slug: "dkmatter8",
+        display: "Recieve 8 Dark Matter"
+    },
+    {
+        slug: "dkmatter7",
+        display: "Recieve 7 Dark Matter"
+    },
+    {
+        slug: "dkmatter6",
+        display: "Recieve 6 Dark Matter"
+    },
+    {
+        slug: "dkmatter5",
+        display: "Recieve 5 Dark Matter"
+    },
+    {
+        slug: "dkmatter4",
+        display: "Recieve 4 Dark Matter"
+    },
+    {
+        slug: "dkmatter3",
+        display: "Recieve 3 Dark Matter"
+    },
+    {
+        slug: "dkmatter2",
+        display: "Recieve 2 Dark Matter"
+    },
+    {
+        slug: "dkmatter1",
+        display: "Recieve 1 Dark Matter"
+    },
 ];
 
 
